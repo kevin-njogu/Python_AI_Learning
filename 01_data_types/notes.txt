@@ -1,0 +1,5 @@
+1. Everything in python is an object
+2. Every object has and ID, Type, and Value
+3. If the ID of an object is changeable the object is mutable else is immutable
+
+4. Types of numbers {Integers, Booleans, Real (floats), complex (2+3j)}
